@@ -8436,6 +8436,11 @@ document.addEventListener('visibilitychange', () => {
 });
 new ResizeObserver(() => resize()).observe(stageEl);
 window.addEventListener('orientationchange', () => setTimeout(resize, 200));
+function urlLevel() {
+  let n = 0;
+  try { n = parseInt(new URLSearchParams(location.search).get('level'), 10); } catch (e) { n = 0; }
+  return n >= 1 && n <= 30 ? n : 0;
+}
 function boot(checkpoint) {
   let bin = readRecord('bp.bin'), tower = readRecord('bp.tower'), L = loadLevel();
   clearClock = bin?.clearClock || 0;
@@ -8446,14 +8451,28 @@ function boot(checkpoint) {
     clearClock = checkpoint.clock; tower = checkpoint.tower; L = checkpoint.frontier;
   }
   G.frontier = L; G.clock = Math.max(clearClock, loadClock(L));
+  const jump = urlLevel();
+  if (jump > G.frontier) {
+    // An unpassed level can still open. Remember it as reached so replay accepts it.
+    G.frontier = jump;
+    try { localStorage.setItem('bp.level', String(jump)); } catch (e) {}
+  }
+  const startAt = jump || G.frontier;
   loadBin(bin); loadTower(tower); loadStains(); loadSmears();
-  setupLevel(L); binLevelStart();
+  setupLevel(startAt); binLevelStart();
   queueMeat(PALETTE.map((_, i) => i)); // and the rest, slowly, while nothing is happening
   resize();
   setCam(G.camIntro);
   for (const p of G.pieces) { p.m.root.visible = false; p.m.shadow.visible = false; }
-  gameText.bind($('#startBtn'), L > 1 ? 'continueLevel' : 'start', { level: L });
+  gameText.bind($('#startBtn'), G.frontier > 1 ? 'continueLevel' : 'start', { level: G.frontier });
   G.mode = 'title'; say(''); replayButtons();
+  if (jump) {
+    G.replay = jump < G.frontier;
+    $('#titleDlg').classList.remove('open');
+    SND.unlock();
+    SND.music.start();
+    startIntro('keepcam');
+  }
 }
 let last = performance.now(), MANUAL = false;
 function tick(dt) {
