@@ -1,7 +1,8 @@
 
 const gameText = createGameI18n({
   messages: blockPuzzleMessages,
-  fallback: 'ko',
+  fallback: 'en',
+  initial: 'en',
   storageKey: 'bp.language',
   aliases: { zh: 'zh-Hans', 'zh-TW': 'zh-Hant', 'zh-HK': 'zh-Hant', 'zh-MO': 'zh-Hant' }
 });
