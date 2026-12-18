@@ -7805,30 +7805,57 @@ function playLevel(L) {
   G.replay = L < G.frontier;
   setupLevel(L); setCam(G.camIntro); startIntro('keepcam');
 }
-// earlier levels, picked from a grid
+// levels 1–30, picked from the board itself
 let pickFrom = null;
+function chooseLevel(L) {
+  L = L | 0;
+  if (L < 1 || L > 30) return;
+  if (L > G.frontier) {
+    G.frontier = L;
+    try { localStorage.setItem('bp.level', String(L)); } catch (e) {}
+  }
+  playLevel(L);
+  try { parent.postMessage({ type: 'pbt-level', level: L }, '*'); } catch (e) {}
+}
 function openPicker(from) {
-  if (G.frontier <= 1) return;
   pickFrom = from;
   const grid = $('#levelGrid'); grid.textContent = '';
-  for (let L = 1; L < G.frontier; L++) {
-    const b = document.createElement('button'); b.type = 'button'; b.textContent = L; b.dataset.level = L;
-    if (L === G.level && G.mode !== 'title') b.className = 'here';
+  const hereLevel = G.mode === 'title' ? 0 : G.level;
+  for (let L = 1; L <= 30; L++) {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = String(L); b.dataset.level = L;
+    if (L === hereLevel) b.className = 'here';
     grid.appendChild(b);
   }
-  $(from === 'title' ? '#titleDlg' : '#pauseDlg').classList.remove('open');
+  const input = $('#pickInput'); if (input) input.value = hereLevel ? String(hereLevel) : '';
+  if (from === 'title') $('#titleDlg').classList.remove('open');
+  else if (from === 'pause') $('#pauseDlg').classList.remove('open');
   $('#pickDlg').classList.add('open');
-  const here = grid.querySelector('.here'); grid.scrollTop = here ? here.offsetTop - grid.clientHeight / 2 : grid.scrollHeight;
 }
 function closePicker() {
   $('#pickDlg').classList.remove('open');
-  $(pickFrom === 'title' ? '#titleDlg' : '#pauseDlg').classList.add('open'); pickFrom = null;
+  if (pickFrom === 'title') $('#titleDlg').classList.add('open');
+  else if (pickFrom === 'pause') $('#pauseDlg').classList.add('open');
+  else if (pickFrom === 'play') { G.paused = false; last = performance.now(); SND.resume(); }
+  pickFrom = null;
 }
-$('#levelGrid').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; SND.unlock(); SND.ui(); playLevel(+b.dataset.level); });
+$('#levelGrid').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; SND.unlock(); SND.ui(); chooseLevel(+b.dataset.level); });
+$('#pickGo').addEventListener('submit', e => { e.preventDefault(); SND.unlock(); SND.ui(); chooseLevel(parseInt($('#pickInput').value, 10)); });
 $('#pickBack').addEventListener('click', () => { SND.unlock(); SND.ui(); closePicker(); });
 $('#replayBtn').addEventListener('click', () => { SND.unlock(); SND.ui(); openPicker('pause'); });
 $('#titleReplayBtn').addEventListener('click', () => { SND.unlock(); SND.ui(); openPicker('title'); });
-function replayButtons() { const on = G.frontier > 1; $('#replayBtn').hidden = !on; $('#titleReplayBtn').hidden = !on; }
+function replayButtons() { $('#replayBtn').hidden = false; $('#titleReplayBtn').hidden = false; }
+window.addEventListener('message', e => {
+  if (e.origin !== 'https://puzzle-block-torture.org' && e.origin !== 'https://www.puzzle-block-torture.org') return;
+  if (!e.data || e.data.type !== 'pbt-select-level' || $('#pickDlg').classList.contains('open')) return;
+  SND.unlock();
+  if (G.mode === 'title' || $('#titleDlg').classList.contains('open')) openPicker('title');
+  else if ($('#pauseDlg').classList.contains('open')) openPicker('pause');
+  else {
+    if (G.hold) { const h = G.hold; endDrag(h.lastX, h.lastY, true); }
+    if (!G.paused) { G.paused = true; SND.suspend(); }
+    openPicker('play');
+  }
+});
 $('#restartBtn').addEventListener('click', restartLevel);
 // the restart button in the header asks once, so a stray tap does not wipe the board
 function openRedo() {

@@ -144,7 +144,20 @@ body.cinema footer>*{visibility:hidden}
 .card .levels button{width:auto;height:48px;padding:0;border-radius:13px;border:1.5px solid #ead2b0;background:#fff;color:#8a5a3a;
   font-size:18px;font-weight:800;box-shadow:0 2px 0 #ead2b0;font-variant-numeric:tabular-nums}
 .card .levels button:active{transform:translateY(2px);box-shadow:none}
-.card .levels button.here{background:#fff2c9;border-color:#f2b84b;box-shadow:0 2px 0 #f2b84b}
+.card .levels button.here{background:#ffe08a;border-color:#e6b04a;box-shadow:0 2px 0 #e6b04a}
+.pick-card{width:min(640px,96vw);text-align:left;padding:18px 16px 14px}
+.pick-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pick-card h2{margin:0;font-size:22px;text-align:left}
+.pick-go{display:flex;align-items:center;gap:8px;margin:0}
+.pick-go label{font-size:15px;font-weight:800;color:#8a5a3a}
+.pick-go input{width:64px;height:36px;border:1.5px solid #ead2b0;border-radius:12px;background:#fff;text-align:center;font:inherit;font-weight:800;color:inherit;-webkit-user-select:text;user-select:text}
+.pick-card .pick-go button{width:auto;height:36px;padding:0 14px;border-radius:12px;background:#fff;color:#8a5a3a;border:1.5px solid #ead2b0;box-shadow:0 2px 0 #ead2b0}
+.pick-range{display:flex;align-items:center;justify-content:space-between;margin:12px 2px 8px;color:#8a5a3a;font-weight:800}
+.pick-card .pick-range button{width:34px;height:34px;padding:0;border-radius:999px;background:#fff;color:#8a5a3a;border:1.5px solid #ead2b0;box-shadow:0 2px 0 #ead2b0;font-size:18px}
+.pick-card .pick-range button:disabled{opacity:.35}
+.pick-card .levels{grid-template-columns:repeat(10,1fr);max-height:none;overflow:visible;margin-bottom:8px}
+@media (max-width:640px){.pick-card .levels{grid-template-columns:repeat(6,1fr)}}
+@media (max-width:420px){.pick-card .levels{grid-template-columns:repeat(5,1fr)}.pick-head{flex-wrap:wrap}}
 nav button.nudge{animation:nudge .9s ease-in-out infinite;border-color:#ff8a5c;color:#c2452c;box-shadow:0 2px 0 #ff8a5c}
 #arcadeFace{position:absolute;z-index:11;left:calc(6px + env(safe-area-inset-left));bottom:6px;display:block;width:38px;height:38px;padding:6px;line-height:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 #arcadeFace svg{display:block;width:100%;height:100%;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(1px 2px 1.5px rgba(0,0,0,.35))}
@@ -287,7 +300,7 @@ html:lang(zh){font-family:system-ui,sans-serif}
   <button class="primary" id="resumeBtn" data-i18n="resume">Resume</button>
   <button class="secondary" id="restartBtn" data-i18n="restart">Restart level</button>
   <button class="secondary" id="upBtn" hidden data-i18n="bin.up">Go back up</button>
-  <button class="secondary" id="replayBtn" hidden data-i18n="replay">Replay a level</button>
+  <button class="secondary" id="replayBtn" data-i18n="selectLevel">Select level</button>
   <button class="secondary" id="downBtn" hidden data-i18n="bin.down">Go down into the bin</button>
   <label class="language-setting">
     <span data-i18n="settings.language">Language</span>
@@ -328,7 +341,7 @@ html:lang(zh){font-family:system-ui,sans-serif}
   </svg>
   <h2 class="title-name" data-i18n="game.title">Block Puzzle</h2>
   <button class="primary" id="startBtn" data-i18n="start">Start</button>
-  <button class="secondary" id="titleReplayBtn" hidden data-i18n="replay">Replay a level</button>
+  <button class="secondary" id="titleReplayBtn" data-i18n="selectLevel">Select level</button>
   <fieldset class="effects-setting" id="effectsSetting">
     <legend data-i18n="settings.effects">Visual style</legend>
     <div class="effects-options">
@@ -353,13 +366,25 @@ html:lang(zh){font-family:system-ui,sans-serif}
   </label>
 </div></div>
 <div class="dialog" id="pickDlg"><div class="card pick-card">
-  <h2 data-i18n="replay">Replay a level</h2>
+  <div class="pick-head">
+    <h2 data-i18n="selectLevel">Select level</h2>
+    <form class="pick-go" id="pickGo">
+      <label for="pickInput" data-i18n="levelWord">Level</label>
+      <input id="pickInput" inputmode="numeric" maxlength="2" autocomplete="off" aria-label="Level number">
+      <button type="submit" data-i18n="levelGo">Go</button>
+    </form>
+  </div>
+  <div class="pick-range">
+    <button type="button" disabled aria-label="Previous levels">‹</button>
+    <span>1 – 30</span>
+    <button type="button" disabled aria-label="Next levels">›</button>
+  </div>
   <div class="levels" id="levelGrid"></div>
   <button class="secondary" id="pickBack" data-i18n="back">Back</button>
 </div></div>
 <button id="reload" data-i18n="reload">Reload screen</button>
 <script src="game-i18n.js?v=3"></script>
-<script src="messages.js?v=17"></script>
+<script src="messages.js?v=18"></script>
 <script>
 const gameText = createGameI18n({
   messages: blockPuzzleMessages,
@@ -8167,30 +8192,57 @@ function playLevel(L) {
   G.replay = L < G.frontier;
   setupLevel(L); setCam(G.camIntro); startIntro('keepcam');
 }
-// earlier levels, picked from a grid
+// levels 1–30, picked from the board itself
 let pickFrom = null;
+function chooseLevel(L) {
+  L = L | 0;
+  if (L < 1 || L > 30) return;
+  if (L > G.frontier) {
+    G.frontier = L;
+    try { localStorage.setItem('bp.level', String(L)); } catch (e) {}
+  }
+  playLevel(L);
+  try { parent.postMessage({ type: 'pbt-level', level: L }, '*'); } catch (e) {}
+}
 function openPicker(from) {
-  if (G.frontier <= 1) return;
   pickFrom = from;
   const grid = $('#levelGrid'); grid.textContent = '';
-  for (let L = 1; L < G.frontier; L++) {
-    const b = document.createElement('button'); b.type = 'button'; b.textContent = L; b.dataset.level = L;
-    if (L === G.level && G.mode !== 'title') b.className = 'here';
+  const hereLevel = G.mode === 'title' ? 0 : G.level;
+  for (let L = 1; L <= 30; L++) {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = String(L); b.dataset.level = L;
+    if (L === hereLevel) b.className = 'here';
     grid.appendChild(b);
   }
-  $(from === 'title' ? '#titleDlg' : '#pauseDlg').classList.remove('open');
+  const input = $('#pickInput'); if (input) input.value = hereLevel ? String(hereLevel) : '';
+  if (from === 'title') $('#titleDlg').classList.remove('open');
+  else if (from === 'pause') $('#pauseDlg').classList.remove('open');
   $('#pickDlg').classList.add('open');
-  const here = grid.querySelector('.here'); grid.scrollTop = here ? here.offsetTop - grid.clientHeight / 2 : grid.scrollHeight;
 }
 function closePicker() {
   $('#pickDlg').classList.remove('open');
-  $(pickFrom === 'title' ? '#titleDlg' : '#pauseDlg').classList.add('open'); pickFrom = null;
+  if (pickFrom === 'title') $('#titleDlg').classList.add('open');
+  else if (pickFrom === 'pause') $('#pauseDlg').classList.add('open');
+  else if (pickFrom === 'play') { G.paused = false; last = performance.now(); SND.resume(); }
+  pickFrom = null;
 }
-$('#levelGrid').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; SND.unlock(); SND.ui(); playLevel(+b.dataset.level); });
+$('#levelGrid').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; SND.unlock(); SND.ui(); chooseLevel(+b.dataset.level); });
+$('#pickGo').addEventListener('submit', e => { e.preventDefault(); SND.unlock(); SND.ui(); chooseLevel(parseInt($('#pickInput').value, 10)); });
 $('#pickBack').addEventListener('click', () => { SND.unlock(); SND.ui(); closePicker(); });
 $('#replayBtn').addEventListener('click', () => { SND.unlock(); SND.ui(); openPicker('pause'); });
 $('#titleReplayBtn').addEventListener('click', () => { SND.unlock(); SND.ui(); openPicker('title'); });
-function replayButtons() { const on = G.frontier > 1; $('#replayBtn').hidden = !on; $('#titleReplayBtn').hidden = !on; }
+function replayButtons() { $('#replayBtn').hidden = false; $('#titleReplayBtn').hidden = false; }
+window.addEventListener('message', e => {
+  if (e.origin !== 'https://puzzle-block-torture.org' && e.origin !== 'https://www.puzzle-block-torture.org') return;
+  if (!e.data || e.data.type !== 'pbt-select-level' || $('#pickDlg').classList.contains('open')) return;
+  SND.unlock();
+  if (G.mode === 'title' || $('#titleDlg').classList.contains('open')) openPicker('title');
+  else if ($('#pauseDlg').classList.contains('open')) openPicker('pause');
+  else {
+    if (G.hold) { const h = G.hold; endDrag(h.lastX, h.lastY, true); }
+    if (!G.paused) { G.paused = true; SND.suspend(); }
+    openPicker('play');
+  }
+});
 $('#restartBtn').addEventListener('click', restartLevel);
 // the restart button in the header asks once, so a stray tap does not wipe the board
 function openRedo() {
