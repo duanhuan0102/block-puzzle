@@ -1,0 +1,482 @@
+[
+  {
+    "path": "/levels/1",
+    "title": "Puzzle Block Torture Level 1 Solution",
+    "description": "Level 1 solution: a 4×4 board with no scissors. Bin 2 spare pieces and place the other three so all 16 cells are covered.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 1 give me?",
+        "a": "None. Level 1 is solved without the scissors."
+      },
+      {
+        "q": "Which pieces do I throw away on level 1?",
+        "a": "Bin 2 whole pieces. This route does not leave an offcut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-1.md"
+  },
+  {
+    "path": "/levels/2",
+    "title": "Puzzle Block Torture Level 2 Solution",
+    "description": "Level 2 solution: a 4×4 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 16 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 2 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 4×4 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 2?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-2.md"
+  },
+  {
+    "path": "/levels/3",
+    "title": "Puzzle Block Torture Level 3 Solution",
+    "description": "Level 3 solution: a 4×4 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 16 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 3 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 4×4 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 3?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-3.md"
+  },
+  {
+    "path": "/levels/4",
+    "title": "Puzzle Block Torture Level 4 Solution",
+    "description": "Level 4 solution: a 4×4 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 16 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 4 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 4×4 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 4?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-4.md"
+  },
+  {
+    "path": "/levels/5",
+    "title": "Puzzle Block Torture Level 5 Solution",
+    "description": "Level 5 solution: a 4×4 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 16 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 5 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 4×4 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 5?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-5.md"
+  },
+  {
+    "path": "/levels/6",
+    "title": "Puzzle Block Torture Level 6 Solution",
+    "description": "Level 6 solution: a 4×4 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 16 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 6 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 4×4 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 6?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-6.md"
+  },
+  {
+    "path": "/levels/7",
+    "title": "Puzzle Block Torture Level 7 Solution",
+    "description": "Level 7 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 7 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 7?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-7.md"
+  },
+  {
+    "path": "/levels/8",
+    "title": "Puzzle Block Torture Level 8 Solution",
+    "description": "Level 8 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 8 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 8?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-8.md"
+  },
+  {
+    "path": "/levels/9",
+    "title": "Puzzle Block Torture Level 9 Solution",
+    "description": "Level 9 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 9 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 9?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-9.md"
+  },
+  {
+    "path": "/levels/10",
+    "title": "Puzzle Block Torture Level 10 Solution",
+    "description": "Level 10 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 10 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 10?",
+        "a": "Bin 3 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-10.md"
+  },
+  {
+    "path": "/levels/11",
+    "title": "Puzzle Block Torture Level 11 Solution",
+    "description": "Level 11 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 11 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 11?",
+        "a": "Bin 3 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-11.md"
+  },
+  {
+    "path": "/levels/12",
+    "title": "Puzzle Block Torture Level 12 Solution",
+    "description": "Level 12 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 12 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 12?",
+        "a": "Bin 3 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-12.md"
+  },
+  {
+    "path": "/levels/13",
+    "title": "Puzzle Block Torture Level 13 Solution",
+    "description": "Level 13 solution: a 6×6 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 36 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 13 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 6×6 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 13?",
+        "a": "Bin 3 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-13.md"
+  },
+  {
+    "path": "/levels/14",
+    "title": "Puzzle Block Torture Level 14 Solution",
+    "description": "Level 14 solution: a 6×6 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 36 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 14 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 6×6 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 14?",
+        "a": "Bin 3 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-14.md"
+  },
+  {
+    "path": "/levels/15",
+    "title": "Puzzle Block Torture Level 15 Solution",
+    "description": "Level 15 solution: a 6×6 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 36 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 15 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 6×6 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 15?",
+        "a": "Bin 3 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-15.md"
+  },
+  {
+    "path": "/levels/16",
+    "title": "Puzzle Block Torture Level 16 Solution",
+    "description": "Level 16 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 16 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 16?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-16.md"
+  },
+  {
+    "path": "/levels/17",
+    "title": "Puzzle Block Torture Level 17 Solution",
+    "description": "Level 17 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 17 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 17?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-17.md"
+  },
+  {
+    "path": "/levels/18",
+    "title": "Puzzle Block Torture Level 18 Solution",
+    "description": "Level 18 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 18 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 18?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-18.md"
+  },
+  {
+    "path": "/levels/19",
+    "title": "Puzzle Block Torture Level 19 Solution",
+    "description": "Level 19 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 19 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 19?",
+        "a": "Bin 3 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-19.md"
+  },
+  {
+    "path": "/levels/20",
+    "title": "Puzzle Block Torture Level 20 Solution",
+    "description": "Level 20 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 20 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 20?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-20.md"
+  },
+  {
+    "path": "/levels/21",
+    "title": "Puzzle Block Torture Level 21 Solution",
+    "description": "Level 21 solution: a 6×6 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 36 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 21 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 6×6 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 21?",
+        "a": "Bin 3 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-21.md"
+  },
+  {
+    "path": "/levels/22",
+    "title": "Puzzle Block Torture Level 22 Solution",
+    "description": "Level 22 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 22 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 22?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-22.md"
+  },
+  {
+    "path": "/levels/23",
+    "title": "Puzzle Block Torture Level 23 Solution",
+    "description": "Level 23 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 23 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 23?",
+        "a": "Bin 3 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-23.md"
+  },
+  {
+    "path": "/levels/24",
+    "title": "Puzzle Block Torture Level 24 Solution",
+    "description": "Level 24 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 24 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 24?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-24.md"
+  },
+  {
+    "path": "/levels/25",
+    "title": "Puzzle Block Torture Level 25 Solution",
+    "description": "Level 25 solution: a 4×4 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 16 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 25 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 4×4 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 25?",
+        "a": "Bin 2 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-25.md"
+  },
+  {
+    "path": "/levels/26",
+    "title": "Puzzle Block Torture Level 26 Solution",
+    "description": "Level 26 solution: a 5×5 board with 1 scissor cut. Bin the spare pieces, make the cut below, and cover all 25 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 26 give me?",
+        "a": "1. Use it on the piece this page names, then cover the rest of the 5×5 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 26?",
+        "a": "Bin 3 whole pieces. Also bin 1 offcut after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-26.md"
+  },
+  {
+    "path": "/levels/27",
+    "title": "Puzzle Block Torture Level 27 Solution",
+    "description": "Level 27 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 27 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 27?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-27.md"
+  },
+  {
+    "path": "/levels/28",
+    "title": "Puzzle Block Torture Level 28 Solution",
+    "description": "Level 28 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 28 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 28?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-28.md"
+  },
+  {
+    "path": "/levels/29",
+    "title": "Puzzle Block Torture Level 29 Solution",
+    "description": "Level 29 solution: a 6×6 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 36 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 29 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 6×6 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 29?",
+        "a": "Bin 3 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-29.md"
+  },
+  {
+    "path": "/levels/30",
+    "title": "Puzzle Block Torture Level 30 Solution",
+    "description": "Level 30 solution: a 7×7 board with 2 scissor cuts. Bin the spare pieces, make the cuts below, and cover all 49 cells.",
+    "faq": [
+      {
+        "q": "How many cuts does Puzzle Block Torture level 30 give me?",
+        "a": "2. Use them on the piece this page names, then cover the rest of the 7×7 board."
+      },
+      {
+        "q": "Which pieces do I throw away on level 30?",
+        "a": "Bin 4 whole pieces. Also bin 2 offcuts after the cut. The other pieces stay on the board."
+      }
+    ],
+    "body": "D:\\project\\block-puzzle\\tools\\pages\\levels-30.md"
+  }
+]

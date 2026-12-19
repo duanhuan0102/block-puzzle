@@ -1,0 +1,2304 @@
+[
+  {
+    "level": 1,
+    "n": 4,
+    "cuts": 0,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "CAAA",
+      "CABB",
+      "CABB",
+      "CCBB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 1 col 3, row 1 col 4, row 2 col 2, row 3 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "2\u00d73 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 3",
+        "covers": "row 2 col 3, row 2 col 4, row 3 col 3, row 3 col 4, row 4 col 3, row 4 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell shape (2\u00d74)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 3 col 1, row 4 col 1, row 4 col 2"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (4\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "E",
+        "name": "6-cell shape (4\u00d73)",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "n": 4,
+    "cuts": 1,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "BBBB",
+      "BACC",
+      "AACC",
+      "AACC"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 2, column 1",
+        "covers": "row 2 col 2, row 3 col 1, row 3 col 2, row 4 col 1, row 4 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 1 col 4, row 2 col 1"
+      },
+      {
+        "letter": "C",
+        "name": "2\u00d73 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 3",
+        "covers": "row 2 col 3, row 2 col 4, row 3 col 3, row 3 col 4, row 4 col 3, row 4 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "E",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "n": 4,
+    "cuts": 1,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "AAAB",
+      "AACB",
+      "ACCB",
+      "CCCB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 2 col 2, row 3 col 1"
+      },
+      {
+        "letter": "B",
+        "name": "4-long vertical bar",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 4, row 2 col 4, row 3 col 4, row 4 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 1",
+        "covers": "row 2 col 3, row 3 col 2, row 3 col 3, row 4 col 1, row 4 col 2, row 4 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "E",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "n": 4,
+    "cuts": 1,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "CCCC",
+      "DDDA",
+      "BBDA",
+      "BBAA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 2, column 3",
+        "covers": "row 2 col 4, row 3 col 4, row 4 col 3, row 4 col 4"
+      },
+      {
+        "letter": "B",
+        "name": "2\u00d72 square",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 3 col 2, row 4 col 1, row 4 col 2"
+      },
+      {
+        "letter": "C",
+        "name": "4-long horizontal bar",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 1 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 2, column 1",
+        "covers": "row 2 col 1, row 2 col 2, row 2 col 3, row 3 col 3"
+      },
+      {
+        "letter": "E",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": true
+      },
+      {
+        "letter": "F",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "n": 4,
+    "cuts": 1,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "CCDD",
+      "CDDA",
+      "CDAA",
+      "BBBA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 2, column 3",
+        "covers": "row 2 col 4, row 3 col 3, row 3 col 4, row 4 col 4"
+      },
+      {
+        "letter": "B",
+        "name": "3-long horizontal bar",
+        "cells": 3,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 1, row 4 col 2, row 4 col 3"
+      },
+      {
+        "letter": "C",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 3 col 1"
+      },
+      {
+        "letter": "D",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 3, row 1 col 4, row 2 col 2, row 2 col 3, row 3 col 2"
+      },
+      {
+        "letter": "E",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": true
+      },
+      {
+        "letter": "F",
+        "name": "3-cell L",
+        "cells": 3,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "n": 4,
+    "cuts": 1,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "CAAA",
+      "CDDD",
+      "CCDB",
+      "CBBB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "3-long horizontal bar",
+        "cells": 3,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 1 col 3, row 1 col 4"
+      },
+      {
+        "letter": "B",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 3, column 2",
+        "covers": "row 3 col 4, row 4 col 2, row 4 col 3, row 4 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell shape (2\u00d74)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 3 col 1, row 3 col 2, row 4 col 1"
+      },
+      {
+        "letter": "D",
+        "name": "S or Z tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 2, column 2",
+        "covers": "row 2 col 2, row 2 col 3, row 2 col 4, row 3 col 3"
+      },
+      {
+        "letter": "E",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "F",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "AAADC",
+      "AADDC",
+      "AADDC",
+      "BBBDC",
+      "BBBCC"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 2 col 2, row 3 col 1, row 3 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "3\u00d72 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 1, row 4 col 2, row 4 col 3, row 5 col 1, row 5 col 2, row 5 col 3"
+      },
+      {
+        "letter": "C",
+        "name": "6-cell shape (2\u00d75)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 5, row 2 col 5, row 3 col 5, row 4 col 5, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 4, row 2 col 3, row 2 col 4, row 3 col 3, row 3 col 4, row 4 col 4"
+      },
+      {
+        "letter": "E",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 8,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "DDCCC",
+      "DDDCC",
+      "DDCCA",
+      "BBAAA",
+      "BBBAA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 3, column 3",
+        "covers": "row 3 col 5, row 4 col 3, row 4 col 4, row 4 col 5, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell shape (3\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 1, row 4 col 2, row 5 col 1, row 5 col 2, row 5 col 3"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 1 col 5, row 2 col 4, row 2 col 5, row 3 col 3, row 3 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 2 col 2, row 2 col 3, row 3 col 1, row 3 col 2"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "F",
+        "name": "6-cell shape (4\u00d72)",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 9,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "CCCCC",
+      "DCCBB",
+      "DBBBB",
+      "DDAAA",
+      "DAAAA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 2",
+        "covers": "row 4 col 3, row 4 col 4, row 4 col 5, row 5 col 2, row 5 col 3, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "B",
+        "name": "6-cell shape (4\u00d72)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 2",
+        "covers": "row 2 col 4, row 2 col 5, row 3 col 2, row 3 col 3, row 3 col 4, row 3 col 5"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 1 col 4, row 1 col 5, row 2 col 2, row 2 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "5-cell shape (2\u00d74)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 2, column 1",
+        "covers": "row 2 col 1, row 3 col 1, row 4 col 1, row 4 col 2, row 5 col 1"
+      },
+      {
+        "letter": "E",
+        "name": "6-cell shape (4\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (4\u00d74)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 10,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "BBBBC",
+      "BCCBC",
+      "DDCCC",
+      "DDAAA",
+      "DEEEA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 4, column 3",
+        "covers": "row 4 col 3, row 4 col 4, row 4 col 5, row 5 col 5"
+      },
+      {
+        "letter": "B",
+        "name": "6-cell shape (4\u00d72)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 1 col 4, row 2 col 1, row 2 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 5, row 2 col 2, row 2 col 3, row 2 col 5, row 3 col 3, row 3 col 4, row 3 col 5"
+      },
+      {
+        "letter": "D",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 3 col 2, row 4 col 1, row 4 col 2, row 5 col 1"
+      },
+      {
+        "letter": "E",
+        "name": "3-long horizontal bar",
+        "cells": 3,
+        "bin": false,
+        "at": "top-left at row 5, column 2",
+        "covers": "row 5 col 2, row 5 col 3, row 5 col 4"
+      },
+      {
+        "letter": "F",
+        "name": "5-cell shape (2\u00d74)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "G",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 11,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "AAABB",
+      "ACCBB",
+      "DCCBB",
+      "DDCEE",
+      "DDEEE"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1"
+      },
+      {
+        "letter": "B",
+        "name": "2\u00d73 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 4, row 1 col 5, row 2 col 4, row 2 col 5, row 3 col 4, row 3 col 5"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 2, column 2",
+        "covers": "row 2 col 2, row 2 col 3, row 3 col 2, row 3 col 3, row 4 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 4 col 2, row 5 col 1, row 5 col 2"
+      },
+      {
+        "letter": "E",
+        "name": "5-cell shape (3\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 4, column 3",
+        "covers": "row 4 col 4, row 4 col 5, row 5 col 3, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "F",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": true
+      },
+      {
+        "letter": "G",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 12,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "ECCCC",
+      "EECDD",
+      "ABBDD",
+      "ABBDD",
+      "AABBD"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 5 col 1, row 5 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 3, column 2",
+        "covers": "row 3 col 2, row 3 col 3, row 4 col 2, row 4 col 3, row 5 col 3, row 5 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 1 col 3, row 1 col 4, row 1 col 5, row 2 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (2\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 2, column 4",
+        "covers": "row 2 col 4, row 2 col 5, row 3 col 4, row 3 col 5, row 4 col 4, row 4 col 5, row 5 col 5"
+      },
+      {
+        "letter": "E",
+        "name": "3-cell L",
+        "cells": 3,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 2 col 2"
+      },
+      {
+        "letter": "F",
+        "name": "5-cell shape (2\u00d74)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 13,
+    "n": 6,
+    "cuts": 2,
+    "ok": true,
+    "cover": 36,
+    "board": [
+      "AFFBBB",
+      "AAFFBB",
+      "EAFFBB",
+      "EAFCDD",
+      "ECCCDD",
+      "ECCDDD"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "5-cell shape (2\u00d74)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 2 col 2, row 3 col 2, row 4 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 4, row 1 col 5, row 1 col 6, row 2 col 5, row 2 col 6, row 3 col 5, row 3 col 6"
+      },
+      {
+        "letter": "C",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 4, column 2",
+        "covers": "row 4 col 4, row 5 col 2, row 5 col 3, row 5 col 4, row 6 col 2, row 6 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 4",
+        "covers": "row 4 col 5, row 4 col 6, row 5 col 5, row 5 col 6, row 6 col 4, row 6 col 5, row 6 col 6"
+      },
+      {
+        "letter": "E",
+        "name": "4-long vertical bar",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 5 col 1, row 6 col 1"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 1 col 3, row 2 col 3, row 2 col 4, row 3 col 3, row 3 col 4, row 4 col 3"
+      },
+      {
+        "letter": "G",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 14,
+    "n": 6,
+    "cuts": 2,
+    "ok": true,
+    "cover": 36,
+    "board": [
+      "CCCDFF",
+      "CCDDDF",
+      "ACDEDF",
+      "AADEEB",
+      "AAEEBB",
+      "AAEEBB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (2\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 4 col 2, row 5 col 1, row 5 col 2, row 6 col 1, row 6 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 4, column 5",
+        "covers": "row 4 col 6, row 5 col 5, row 5 col 6, row 6 col 5, row 6 col 6"
+      },
+      {
+        "letter": "C",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 2 col 2, row 3 col 2"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 4, row 2 col 3, row 2 col 4, row 2 col 5, row 3 col 3, row 3 col 5, row 4 col 3"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 3",
+        "covers": "row 3 col 4, row 4 col 4, row 4 col 5, row 5 col 3, row 5 col 4, row 6 col 3, row 6 col 4"
+      },
+      {
+        "letter": "F",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 2 col 6, row 3 col 6"
+      },
+      {
+        "letter": "G",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 15,
+    "n": 6,
+    "cuts": 2,
+    "ok": true,
+    "cover": 36,
+    "board": [
+      "FFBBAA",
+      "FFFBAA",
+      "CDDBAA",
+      "CCDDAA",
+      "CCDDEE",
+      "CCCDEE"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "2\u00d74 rectangle",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 2 col 5, row 2 col 6, row 3 col 5, row 3 col 6, row 4 col 5, row 4 col 6"
+      },
+      {
+        "letter": "B",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 2 col 4, row 3 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 4 col 2, row 5 col 1, row 5 col 2, row 6 col 1, row 6 col 2, row 6 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 2",
+        "covers": "row 3 col 2, row 3 col 3, row 4 col 3, row 4 col 4, row 5 col 3, row 5 col 4, row 6 col 4"
+      },
+      {
+        "letter": "E",
+        "name": "2\u00d72 square",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 5, column 5",
+        "covers": "row 5 col 5, row 5 col 6, row 6 col 5, row 6 col 6"
+      },
+      {
+        "letter": "F",
+        "name": "5-cell shape (3\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 2 col 2, row 2 col 3"
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 16,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "BCCCEEE",
+      "BBCCDEE",
+      "BCCCDEE",
+      "BBGDDDF",
+      "BGGGDFF",
+      "AAAGGFF",
+      "AAAAGFF"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 6, column 1",
+        "covers": "row 6 col 1, row 6 col 2, row 6 col 3, row 7 col 1, row 7 col 2, row 7 col 3, row 7 col 4"
+      },
+      {
+        "letter": "B",
+        "name": "7-cell shape (2\u00d75)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 2 col 2, row 3 col 1, row 4 col 1, row 4 col 2, row 5 col 1"
+      },
+      {
+        "letter": "C",
+        "name": "8-cell shape (3\u00d73)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 1 col 3, row 1 col 4, row 2 col 3, row 2 col 4, row 3 col 2, row 3 col 3, row 3 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 4",
+        "covers": "row 2 col 5, row 3 col 5, row 4 col 4, row 4 col 5, row 4 col 6, row 5 col 5"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 1 col 7, row 2 col 6, row 2 col 7, row 3 col 6, row 3 col 7"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (2\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 6",
+        "covers": "row 4 col 7, row 5 col 6, row 5 col 7, row 6 col 6, row 6 col 7, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (4\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 2",
+        "covers": "row 4 col 3, row 5 col 2, row 5 col 3, row 5 col 4, row 6 col 4, row 6 col 5, row 7 col 5"
+      },
+      {
+        "letter": "H",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "8-cell shape (5\u00d73)",
+        "cells": 8,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 17,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "GBBBCCF",
+      "GBBBBCF",
+      "GGGGGCF",
+      "GAAACCF",
+      "AAEACFF",
+      "AEEDDDD",
+      "EEEEDDD"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 2, row 4 col 3, row 4 col 4, row 5 col 1, row 5 col 2, row 5 col 4, row 6 col 1"
+      },
+      {
+        "letter": "B",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 1 col 3, row 1 col 4, row 2 col 2, row 2 col 3, row 2 col 4, row 2 col 5"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (2\u00d75)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 2 col 6, row 3 col 6, row 4 col 5, row 4 col 6, row 5 col 5"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 6, column 4",
+        "covers": "row 6 col 4, row 6 col 5, row 6 col 6, row 6 col 7, row 7 col 5, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 5, column 1",
+        "covers": "row 5 col 3, row 6 col 2, row 6 col 3, row 7 col 1, row 7 col 2, row 7 col 3, row 7 col 4"
+      },
+      {
+        "letter": "F",
+        "name": "6-cell shape (2\u00d75)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 6",
+        "covers": "row 1 col 7, row 2 col 7, row 3 col 7, row 4 col 7, row 5 col 6, row 5 col 7"
+      },
+      {
+        "letter": "G",
+        "name": "8-cell shape (5\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 3 col 1, row 3 col 2, row 3 col 3, row 3 col 4, row 3 col 5, row 4 col 1"
+      },
+      {
+        "letter": "H",
+        "name": "8-cell shape (5\u00d73)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "7-cell shape (2\u00d74)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 18,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "CCCBBFF",
+      "CCCBFFF",
+      "ECGBBFF",
+      "EEGGBAF",
+      "EGGGBAD",
+      "EEGGAAD",
+      "EEAAADD"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (4\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 3",
+        "covers": "row 4 col 6, row 5 col 6, row 6 col 5, row 6 col 6, row 7 col 3, row 7 col 4, row 7 col 5"
+      },
+      {
+        "letter": "B",
+        "name": "7-cell shape (2\u00d75)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 4, row 1 col 5, row 2 col 4, row 3 col 4, row 3 col 5, row 4 col 5, row 5 col 5"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 2 col 2, row 2 col 3, row 3 col 2"
+      },
+      {
+        "letter": "D",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 5, column 6",
+        "covers": "row 5 col 7, row 6 col 7, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "E",
+        "name": "8-cell shape (2\u00d75)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 4 col 2, row 5 col 1, row 6 col 1, row 6 col 2, row 7 col 1, row 7 col 2"
+      },
+      {
+        "letter": "F",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 6, row 1 col 7, row 2 col 5, row 2 col 6, row 2 col 7, row 3 col 6, row 3 col 7, row 4 col 7"
+      },
+      {
+        "letter": "G",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 3, column 2",
+        "covers": "row 3 col 3, row 4 col 3, row 4 col 4, row 5 col 2, row 5 col 3, row 5 col 4, row 6 col 3, row 6 col 4"
+      },
+      {
+        "letter": "H",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "7-cell shape (2\u00d75)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "7-cell shape (2\u00d75)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 19,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "AACCB",
+      "AACBB",
+      "EEDBB",
+      "EEDDD",
+      "EEEDD"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "2\u00d72 square",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 2 col 2"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 5, row 2 col 4, row 2 col 5, row 3 col 4, row 3 col 5"
+      },
+      {
+        "letter": "C",
+        "name": "3-cell L",
+        "cells": 3,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 2 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 3, column 3",
+        "covers": "row 3 col 3, row 4 col 3, row 4 col 4, row 4 col 5, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 3 col 2, row 4 col 1, row 4 col 2, row 5 col 1, row 5 col 2, row 5 col 3"
+      },
+      {
+        "letter": "F",
+        "name": "6-cell shape (4\u00d72)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "G",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 20,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "BCAAAAA",
+      "BCCCCAA",
+      "BBCCDDD",
+      "BEDDDDD",
+      "BEEGGGG",
+      "EEFFGGG",
+      "EEFFFFF"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 1 col 5, row 1 col 6, row 1 col 7, row 2 col 6, row 2 col 7"
+      },
+      {
+        "letter": "B",
+        "name": "6-cell shape (2\u00d75)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 2 col 1, row 3 col 1, row 3 col 2, row 4 col 1, row 5 col 1"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 2, row 2 col 2, row 2 col 3, row 2 col 4, row 2 col 5, row 3 col 3, row 3 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "8-cell shape (5\u00d72)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 3, column 3",
+        "covers": "row 3 col 5, row 3 col 6, row 3 col 7, row 4 col 3, row 4 col 4, row 4 col 5, row 4 col 6, row 4 col 7"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 2, row 5 col 2, row 5 col 3, row 6 col 1, row 6 col 2, row 7 col 1, row 7 col 2"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 6, column 3",
+        "covers": "row 6 col 3, row 6 col 4, row 7 col 3, row 7 col 4, row 7 col 5, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 5, column 4",
+        "covers": "row 5 col 4, row 5 col 5, row 5 col 6, row 5 col 7, row 6 col 5, row 6 col 6, row 6 col 7"
+      },
+      {
+        "letter": "H",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "7-cell shape (4\u00d74)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "8-cell shape (4\u00d73)",
+        "cells": 8,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 21,
+    "n": 6,
+    "cuts": 2,
+    "ok": true,
+    "cover": 36,
+    "board": [
+      "EEEAAF",
+      "EEEAAF",
+      "CCCFFF",
+      "CCDBBF",
+      "CCDDBF",
+      "DDDDBB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "2\u00d72 square",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 4, row 1 col 5, row 2 col 4, row 2 col 5"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 4, column 4",
+        "covers": "row 4 col 4, row 4 col 5, row 5 col 5, row 6 col 5, row 6 col 6"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 3 col 2, row 3 col 3, row 4 col 1, row 4 col 2, row 5 col 1, row 5 col 2"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 3, row 5 col 3, row 5 col 4, row 6 col 1, row 6 col 2, row 6 col 3, row 6 col 4"
+      },
+      {
+        "letter": "E",
+        "name": "3\u00d72 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 2 col 2, row 2 col 3"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (3\u00d75)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 6, row 2 col 6, row 3 col 4, row 3 col 5, row 3 col 6, row 4 col 6, row 5 col 6"
+      },
+      {
+        "letter": "G",
+        "name": "6-cell shape (4\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 22,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "DDDDGGG",
+      "DDDEGGG",
+      "DEEEGBB",
+      "FEEEFBB",
+      "FFFFFBB",
+      "CCAAAAB",
+      "CCCAAAB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 6, column 3",
+        "covers": "row 6 col 3, row 6 col 4, row 6 col 5, row 6 col 6, row 7 col 4, row 7 col 5, row 7 col 6"
+      },
+      {
+        "letter": "B",
+        "name": "8-cell shape (2\u00d75)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 3, column 6",
+        "covers": "row 3 col 6, row 3 col 7, row 4 col 6, row 4 col 7, row 5 col 6, row 5 col 7, row 6 col 7, row 7 col 7"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell shape (3\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 6, column 1",
+        "covers": "row 6 col 1, row 6 col 2, row 7 col 1, row 7 col 2, row 7 col 3"
+      },
+      {
+        "letter": "D",
+        "name": "8-cell shape (4\u00d73)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 1 col 4, row 2 col 1, row 2 col 2, row 2 col 3, row 3 col 1"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 2, column 2",
+        "covers": "row 2 col 4, row 3 col 2, row 3 col 3, row 3 col 4, row 4 col 2, row 4 col 3, row 4 col 4"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 1, row 4 col 5, row 5 col 1, row 5 col 2, row 5 col 3, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 1 col 7, row 2 col 5, row 2 col 6, row 2 col 7, row 3 col 5"
+      },
+      {
+        "letter": "H",
+        "name": "8-cell shape (3\u00d75)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "8-cell shape (4\u00d73)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 23,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "BBBCC",
+      "BDCCA",
+      "DDECA",
+      "EEEAA",
+      "EEEAA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 4",
+        "covers": "row 2 col 5, row 3 col 5, row 4 col 4, row 4 col 5, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "B",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 4, row 1 col 5, row 2 col 3, row 2 col 4, row 3 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "3-cell L",
+        "cells": 3,
+        "bin": false,
+        "at": "top-left at row 2, column 1",
+        "covers": "row 2 col 2, row 3 col 1, row 3 col 2"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 3, row 4 col 1, row 4 col 2, row 4 col 3, row 5 col 1, row 5 col 2, row 5 col 3"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "G",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "S or Z tetromino",
+        "cells": 4,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 24,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "DDEEEBB",
+      "DDEEEEB",
+      "GDDDBBB",
+      "GADCCCF",
+      "GAACCFF",
+      "GAACCFF",
+      "GAACFFF"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (2\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 2",
+        "covers": "row 4 col 2, row 5 col 2, row 5 col 3, row 6 col 2, row 6 col 3, row 7 col 2, row 7 col 3"
+      },
+      {
+        "letter": "B",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 6, row 1 col 7, row 2 col 7, row 3 col 5, row 3 col 6, row 3 col 7"
+      },
+      {
+        "letter": "C",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 4, column 4",
+        "covers": "row 4 col 4, row 4 col 5, row 4 col 6, row 5 col 4, row 5 col 5, row 6 col 4, row 6 col 5, row 7 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "8-cell shape (4\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 2 col 2, row 3 col 2, row 3 col 3, row 3 col 4, row 4 col 3"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 1 col 5, row 2 col 3, row 2 col 4, row 2 col 5, row 2 col 6"
+      },
+      {
+        "letter": "F",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 4, column 5",
+        "covers": "row 4 col 7, row 5 col 6, row 5 col 7, row 6 col 6, row 6 col 7, row 7 col 5, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "G",
+        "name": "5-long vertical bar",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 5 col 1, row 6 col 1, row 7 col 1"
+      },
+      {
+        "letter": "H",
+        "name": "4\u00d72 rectangle",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "8-cell shape (4\u00d73)",
+        "cells": 8,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 25,
+    "n": 4,
+    "cuts": 1,
+    "ok": true,
+    "cover": 16,
+    "board": [
+      "CCCB",
+      "ACBB",
+      "ACBB",
+      "AAAA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "6-cell shape (4\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 2, column 1",
+        "covers": "row 2 col 1, row 3 col 1, row 4 col 1, row 4 col 2, row 4 col 3, row 4 col 4"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 4, row 2 col 3, row 2 col 4, row 3 col 3, row 3 col 4"
+      },
+      {
+        "letter": "C",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 2, row 3 col 2"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "E",
+        "name": "2\u00d73 rectangle",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 26,
+    "n": 5,
+    "cuts": 1,
+    "ok": true,
+    "cover": 25,
+    "board": [
+      "BBDDD",
+      "BCCCD",
+      "BBACD",
+      "AAAED",
+      "AEEEE"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "5-cell plus or cross",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 3, row 4 col 1, row 4 col 2, row 4 col 3, row 5 col 1"
+      },
+      {
+        "letter": "B",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 3 col 1, row 3 col 2"
+      },
+      {
+        "letter": "C",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 2, column 2",
+        "covers": "row 2 col 2, row 2 col 3, row 2 col 4, row 3 col 4"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (3\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 1 col 5, row 2 col 5, row 3 col 5, row 4 col 5"
+      },
+      {
+        "letter": "E",
+        "name": "5-cell shape (4\u00d72)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 4, column 2",
+        "covers": "row 4 col 4, row 5 col 2, row 5 col 3, row 5 col 4, row 5 col 5"
+      },
+      {
+        "letter": "F",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "G",
+        "name": "5-long vertical bar",
+        "cells": 5,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "6-cell shape (4\u00d72)",
+        "cells": 6,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 27,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "CCCEDDD",
+      "CEEEDDD",
+      "CEEFFFF",
+      "CEGFFAF",
+      "CGGAAAB",
+      "GGGAAAB",
+      "GGBBBBB"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 4",
+        "covers": "row 4 col 6, row 5 col 4, row 5 col 5, row 5 col 6, row 6 col 4, row 6 col 5, row 6 col 6"
+      },
+      {
+        "letter": "B",
+        "name": "7-cell shape (5\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 5, column 3",
+        "covers": "row 5 col 7, row 6 col 7, row 7 col 3, row 7 col 4, row 7 col 5, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "C",
+        "name": "7-cell shape (3\u00d75)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 3 col 1, row 4 col 1, row 5 col 1"
+      },
+      {
+        "letter": "D",
+        "name": "3\u00d72 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 1 col 7, row 2 col 5, row 2 col 6, row 2 col 7"
+      },
+      {
+        "letter": "E",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 4, row 2 col 2, row 2 col 3, row 2 col 4, row 3 col 2, row 3 col 3, row 4 col 2"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (4\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 4",
+        "covers": "row 3 col 4, row 3 col 5, row 3 col 6, row 3 col 7, row 4 col 4, row 4 col 5, row 4 col 7"
+      },
+      {
+        "letter": "G",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 3, row 5 col 2, row 5 col 3, row 6 col 1, row 6 col 2, row 6 col 3, row 7 col 1, row 7 col 2"
+      },
+      {
+        "letter": "H",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 28,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "EEBBDCC",
+      "EEBBDDC",
+      "EBBDDCC",
+      "EBGDDCC",
+      "FFGGDAC",
+      "FGGAAAA",
+      "FFGGAAA"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "8-cell shape (4\u00d73)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 5, column 4",
+        "covers": "row 5 col 6, row 6 col 4, row 6 col 5, row 6 col 6, row 6 col 7, row 7 col 5, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "B",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 2",
+        "covers": "row 1 col 3, row 1 col 4, row 2 col 3, row 2 col 4, row 3 col 2, row 3 col 3, row 4 col 2"
+      },
+      {
+        "letter": "C",
+        "name": "8-cell shape (2\u00d75)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 6",
+        "covers": "row 1 col 6, row 1 col 7, row 2 col 7, row 3 col 6, row 3 col 7, row 4 col 6, row 4 col 7, row 5 col 7"
+      },
+      {
+        "letter": "D",
+        "name": "8-cell shape (3\u00d75)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 5, row 2 col 5, row 2 col 6, row 3 col 4, row 3 col 5, row 4 col 4, row 4 col 5, row 5 col 5"
+      },
+      {
+        "letter": "E",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 2 col 2, row 3 col 1, row 4 col 1"
+      },
+      {
+        "letter": "F",
+        "name": "5-cell shape (2\u00d73)",
+        "cells": 5,
+        "bin": false,
+        "at": "top-left at row 5, column 1",
+        "covers": "row 5 col 1, row 5 col 2, row 6 col 1, row 7 col 1, row 7 col 2"
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 2",
+        "covers": "row 4 col 3, row 5 col 3, row 5 col 4, row 6 col 2, row 6 col 3, row 7 col 3, row 7 col 4"
+      },
+      {
+        "letter": "H",
+        "name": "8-cell shape (4\u00d74)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "8-cell shape (4\u00d74)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "8-cell shape (3\u00d74)",
+        "cells": 8,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 29,
+    "n": 6,
+    "cuts": 2,
+    "ok": true,
+    "cover": 36,
+    "board": [
+      "BBBDDD",
+      "BBBDDD",
+      "ABBFFD",
+      "AAAAFC",
+      "EAAFFC",
+      "EEEFCC"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 3, column 1",
+        "covers": "row 3 col 1, row 4 col 1, row 4 col 2, row 4 col 3, row 4 col 4, row 5 col 2, row 5 col 3"
+      },
+      {
+        "letter": "B",
+        "name": "8-cell shape (3\u00d73)",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 1 col 3, row 2 col 1, row 2 col 2, row 2 col 3, row 3 col 2, row 3 col 3"
+      },
+      {
+        "letter": "C",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 4, column 5",
+        "covers": "row 4 col 6, row 5 col 6, row 6 col 5, row 6 col 6"
+      },
+      {
+        "letter": "D",
+        "name": "7-cell shape (3\u00d73)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 1, column 4",
+        "covers": "row 1 col 4, row 1 col 5, row 1 col 6, row 2 col 4, row 2 col 5, row 2 col 6, row 3 col 6"
+      },
+      {
+        "letter": "E",
+        "name": "T or L tetromino",
+        "cells": 4,
+        "bin": false,
+        "at": "top-left at row 5, column 1",
+        "covers": "row 5 col 1, row 6 col 1, row 6 col 2, row 6 col 3"
+      },
+      {
+        "letter": "F",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 3, column 4",
+        "covers": "row 3 col 4, row 3 col 5, row 4 col 5, row 5 col 4, row 5 col 5, row 6 col 4"
+      },
+      {
+        "letter": "G",
+        "name": "7-cell shape (4\u00d73)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "H",
+        "name": "6-cell shape (4\u00d72)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "8-cell shape (4\u00d74)",
+        "cells": 8,
+        "bin": true
+      }
+    ]
+  },
+  {
+    "level": 30,
+    "n": 7,
+    "cuts": 2,
+    "ok": true,
+    "cover": 49,
+    "board": [
+      "EECCDDD",
+      "EECCCDD",
+      "EECCCCD",
+      "EEAAAFG",
+      "AAAAFFG",
+      "BBBFFGG",
+      "BBBFFGG"
+    ],
+    "pieces": [
+      {
+        "letter": "A",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 1",
+        "covers": "row 4 col 3, row 4 col 4, row 4 col 5, row 5 col 1, row 5 col 2, row 5 col 3, row 5 col 4"
+      },
+      {
+        "letter": "B",
+        "name": "3\u00d72 rectangle",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 6, column 1",
+        "covers": "row 6 col 1, row 6 col 2, row 6 col 3, row 7 col 1, row 7 col 2, row 7 col 3"
+      },
+      {
+        "letter": "C",
+        "name": "9-cell shape (4\u00d73)",
+        "cells": 9,
+        "bin": false,
+        "at": "top-left at row 1, column 3",
+        "covers": "row 1 col 3, row 1 col 4, row 2 col 3, row 2 col 4, row 2 col 5, row 3 col 3, row 3 col 4, row 3 col 5, row 3 col 6"
+      },
+      {
+        "letter": "D",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 1, column 5",
+        "covers": "row 1 col 5, row 1 col 6, row 1 col 7, row 2 col 6, row 2 col 7, row 3 col 7"
+      },
+      {
+        "letter": "E",
+        "name": "2\u00d74 rectangle",
+        "cells": 8,
+        "bin": false,
+        "at": "top-left at row 1, column 1",
+        "covers": "row 1 col 1, row 1 col 2, row 2 col 1, row 2 col 2, row 3 col 1, row 3 col 2, row 4 col 1, row 4 col 2"
+      },
+      {
+        "letter": "F",
+        "name": "7-cell shape (3\u00d74)",
+        "cells": 7,
+        "bin": false,
+        "at": "top-left at row 4, column 4",
+        "covers": "row 4 col 6, row 5 col 5, row 5 col 6, row 6 col 4, row 6 col 5, row 7 col 4, row 7 col 5"
+      },
+      {
+        "letter": "G",
+        "name": "6-cell shape (2\u00d74)",
+        "cells": 6,
+        "bin": false,
+        "at": "top-left at row 4, column 6",
+        "covers": "row 4 col 7, row 5 col 7, row 6 col 6, row 6 col 7, row 7 col 6, row 7 col 7"
+      },
+      {
+        "letter": "H",
+        "name": "6-cell shape (3\u00d73)",
+        "cells": 6,
+        "bin": true
+      },
+      {
+        "letter": "I",
+        "name": "7-cell shape (5\u00d72)",
+        "cells": 7,
+        "bin": true
+      },
+      {
+        "letter": "J",
+        "name": "8-cell shape (3\u00d73)",
+        "cells": 8,
+        "bin": true
+      },
+      {
+        "letter": "K",
+        "name": "8-cell shape (3\u00d73)",
+        "cells": 8,
+        "bin": true
+      }
+    ]
+  }
+]
