@@ -11,6 +11,13 @@ function createGameI18n({ messages, fallback, storageKey, aliases = {}, initial 
     if (supported(saved)) preference = saved;
   } catch { /* The selection still works for this visit. */ }
 
+  // ?lang=xx from the embedding page overrides the stored choice for this visit.
+  try {
+    const fromUrl = new URLSearchParams(location.search).get('lang');
+    const picked = fromUrl && (supported(fromUrl) ? fromUrl : languageTags.get(fromUrl.toLowerCase()));
+    if (picked) preference = picked;
+  } catch { /* Ignore a malformed query string. */ }
+
   function resolveLanguage() {
     if (preference !== 'auto') return preference;
     for (const tag of [...(navigator.languages || []), navigator.language || '']) {
@@ -79,3 +86,23 @@ function createGameI18n({ messages, fallback, storageKey, aliases = {}, initial 
 
   return { bind };
 }
+
+/* ?autostart=1 — an embedding page can skip the title dialog. */
+(function () {
+  if (new URLSearchParams(location.search).get('autostart') !== '1') return;
+  let waits = 0, clicks = 0;
+  function tryStart() {
+    const dlg = document.getElementById('titleDlg');
+    const btn = document.getElementById('startBtn');
+    if (!dlg) {                                   // DOM not parsed yet
+      if (++waits < 30) setTimeout(tryStart, 200);
+      return;
+    }
+    if (!dlg.classList.contains('open')) return;  // already started
+    if (clicks >= 6) return;
+    clicks++;
+    if (btn && !btn.disabled) btn.click();
+    setTimeout(tryStart, 600);
+  }
+  setTimeout(tryStart, 400);
+})();
