@@ -1,3 +1,12 @@
+/* ?autostart=1 — hide the title dialog from the first frame so an embedding page goes straight to the board. */
+if (new URLSearchParams(location.search).get('autostart') === '1') {
+  document.documentElement.classList.add('autostart');
+  const hide = document.createElement('style');
+  hide.id = 'autostart-hide';
+  hide.textContent = '#titleDlg{display:none!important}';
+  document.head.appendChild(hide);
+}
+
 /* Shared by games. Supply a message catalog and a game-specific preference key. */
 function createGameI18n({ messages, fallback, storageKey, aliases = {}, initial = 'auto' }) {
   const supported = tag => Object.prototype.hasOwnProperty.call(messages, tag);
@@ -87,22 +96,26 @@ function createGameI18n({ messages, fallback, storageKey, aliases = {}, initial 
   return { bind };
 }
 
-/* ?autostart=1 — an embedding page can skip the title dialog. */
+/* ?autostart=1 — click Start as soon as the game script is listening; retry until it takes. */
 (function () {
   if (new URLSearchParams(location.search).get('autostart') !== '1') return;
-  let waits = 0, clicks = 0;
+  let waits = 0, tries = 0;
+  function unhide() {
+    const hide = document.getElementById('autostart-hide');
+    if (hide) hide.remove();
+    document.documentElement.classList.remove('autostart');
+  }
   function tryStart() {
     const dlg = document.getElementById('titleDlg');
     const btn = document.getElementById('startBtn');
     if (!dlg) {                                   // DOM not parsed yet
-      if (++waits < 30) setTimeout(tryStart, 200);
+      if (++waits < 30) setTimeout(tryStart, 100);
       return;
     }
-    if (!dlg.classList.contains('open')) return;  // already started
-    if (clicks >= 6) return;
-    clicks++;
+    if (!dlg.classList.contains('open')) { unhide(); return; }  // already started
+    if (++tries > 40) { unhide(); return; }       // never took: show the dialog rather than trap the player
     if (btn && !btn.disabled) btn.click();
-    setTimeout(tryStart, 600);
+    setTimeout(tryStart, 200);
   }
-  setTimeout(tryStart, 400);
+  tryStart();
 })();
